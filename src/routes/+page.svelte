@@ -2,6 +2,7 @@
 	import { learningStore } from '$lib/db/store.svelte';
 	import { ArrowRight, BookOpen, Heart, ShieldCheck, Sparkles, CalendarCheck, Baby } from 'lucide-svelte';
 	import modulesData from '$lib/data/modules.json';
+	import TeamProfiles from '$lib/components/TeamProfiles.svelte';
 </script>
 
 <div class="max-w-5xl mx-auto px-4 py-6 md:py-10 space-y-8 md:space-y-12">
@@ -197,4 +198,7 @@
 			</a>
 		</div>
 	</section>
+
+	<!-- Profile Tim Penyusun (3 Orang) -->
+	<TeamProfiles />
 </div>

@@ -52,18 +52,22 @@
 <aside
 	class="hidden lg:flex fixed top-0 bottom-0 left-0 w-64 h-screen bg-[#7458A2] text-white flex-col justify-between z-30 shrink-0 shadow-lg overflow-y-auto no-scrollbar"
 >
-	<!-- Top Brand -->
+	<!-- Top Brand with Kemenkes Logo -->
 	<div class="p-6 border-b border-white/10 shrink-0">
 		<a href="/" class="flex items-center gap-2.5 group">
-			<div class="w-9 h-9 rounded-xl bg-white/20 backdrop-blur-xs flex items-center justify-center text-white shrink-0 shadow-xs">
-				<Sparkles class="w-5 h-5 text-pink-200" />
+			<div class="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">
+				<img
+					src="/images/logo-kemenkes-mark.png"
+					alt="Logo Kemenkes"
+					class="w-7 h-7 object-contain"
+				/>
 			</div>
 			<div>
 				<div class="text-sm font-bold tracking-tight text-white leading-tight">
 					MOOC Perinatal
 				</div>
 				<div class="text-[10px] text-pink-200 font-medium">
-					Edukasi Ibu & Bayi
+					Kemenkes Poltekkes
 				</div>
 			</div>
 		</a>
