@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-perinatal-sidebar: #7458A2;
+  --color-perinatal-sidebar-hover: #654B90;
+  --color-perinatal-sidebar-active: #5A4083;
+  
+  --color-perinatal-purple: #7458A2;
+  --color-perinatal-purple-hover: #654B90;
+  --color-perinatal-purple-soft: #F3EEF6;
+  --color-perinatal-banner: #EDE6EE;
+  
+  --color-perinatal-pink: #E8658B;
+  --color-perinatal-pink-hover: #D75178;
+  --color-perinatal-pink-soft: #FDF2F5;
+  --color-perinatal-pink-border: #FCE7ED;
+  
+  --color-perinatal-teal: #00A389;
+  --color-perinatal-teal-soft: #EEFBF7;
+  
+  --color-perinatal-amber: #EAA034;
+  --color-perinatal-amber-soft: #FEF8ED;
+  
+  --color-perinatal-blue: #3B82F6;
+  --color-perinatal-blue-soft: #EFF6FF;
+  
+  --color-perinatal-navy: #2D264B;
+  --color-perinatal-bg: #F8F9FB;
+  --color-perinatal-card: #FFFFFF;
+}
+
+/* Base resets & typography */
+html {
+  scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-perinatal-bg);
+  color: #2D264B;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hide scrollbar for pills/tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

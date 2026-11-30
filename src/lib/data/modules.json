@@ -1,0 +1,341 @@
+[
+  {
+    "id": 1,
+    "title": "Konsep Dasar Kehamilan",
+    "description": "Memahami proses awal pembuahan, fase trimester kehamilan, dan adaptasi biologis tubuh ibu sejak dini.",
+    "icon": "Baby",
+    "color": "pink",
+    "badgeBg": "#FDF2F4",
+    "badgeBorder": "#FCE7F3",
+    "badgeColor": "#E95585",
+    "videoUrl": "/videos/video-1.mp4",
+    "totalSlideCount": 37,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Langkah Awal Kehamilan",
+        "slideCount": 10,
+        "slides": [
+          "/slides/modul-1/part-1/slide-01.webp",
+          "/slides/modul-1/part-1/slide-02.webp",
+          "/slides/modul-1/part-1/slide-03.webp",
+          "/slides/modul-1/part-1/slide-04.webp",
+          "/slides/modul-1/part-1/slide-05.webp",
+          "/slides/modul-1/part-1/slide-06.webp",
+          "/slides/modul-1/part-1/slide-07.webp",
+          "/slides/modul-1/part-1/slide-08.webp",
+          "/slides/modul-1/part-1/slide-09.webp",
+          "/slides/modul-1/part-1/slide-10.webp"
+        ]
+      },
+      {
+        "partNumber": 2,
+        "title": "Trimester dalam Kehamilan",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-1/part-2/slide-01.webp",
+          "/slides/modul-1/part-2/slide-02.webp",
+          "/slides/modul-1/part-2/slide-03.webp",
+          "/slides/modul-1/part-2/slide-04.webp",
+          "/slides/modul-1/part-2/slide-05.webp",
+          "/slides/modul-1/part-2/slide-06.webp",
+          "/slides/modul-1/part-2/slide-07.webp",
+          "/slides/modul-1/part-2/slide-08.webp",
+          "/slides/modul-1/part-2/slide-09.webp",
+          "/slides/modul-1/part-2/slide-10.webp",
+          "/slides/modul-1/part-2/slide-11.webp",
+          "/slides/modul-1/part-2/slide-12.webp",
+          "/slides/modul-1/part-2/slide-13.webp",
+          "/slides/modul-1/part-2/slide-14.webp",
+          "/slides/modul-1/part-2/slide-15.webp"
+        ]
+      },
+      {
+        "partNumber": 3,
+        "title": "Perubahan Ibu Hamil",
+        "slideCount": 12,
+        "slides": [
+          "/slides/modul-1/part-3/slide-01.webp",
+          "/slides/modul-1/part-3/slide-02.webp",
+          "/slides/modul-1/part-3/slide-03.webp",
+          "/slides/modul-1/part-3/slide-04.webp",
+          "/slides/modul-1/part-3/slide-05.webp",
+          "/slides/modul-1/part-3/slide-06.webp",
+          "/slides/modul-1/part-3/slide-07.webp",
+          "/slides/modul-1/part-3/slide-08.webp",
+          "/slides/modul-1/part-3/slide-09.webp",
+          "/slides/modul-1/part-3/slide-10.webp",
+          "/slides/modul-1/part-3/slide-11.webp",
+          "/slides/modul-1/part-3/slide-12.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Nutrisi dan Gaya Hidup Sehat pada Ibu Hamil",
+    "description": "Panduan asupan gizi makro & mikro esensial, pantangan makanan, dan aktivitas fisik aman selama kehamilan.",
+    "icon": "Apple",
+    "color": "purple",
+    "badgeBg": "#F5F3FF",
+    "badgeBorder": "#EDE9FE",
+    "badgeColor": "#7C6CB5",
+    "videoUrl": "/videos/video-2.mp4",
+    "totalSlideCount": 30,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Kebutuhan Nutrisi Ibu Hamil",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-2/part-1/slide-01.webp",
+          "/slides/modul-2/part-1/slide-02.webp",
+          "/slides/modul-2/part-1/slide-03.webp",
+          "/slides/modul-2/part-1/slide-04.webp",
+          "/slides/modul-2/part-1/slide-05.webp",
+          "/slides/modul-2/part-1/slide-06.webp",
+          "/slides/modul-2/part-1/slide-07.webp",
+          "/slides/modul-2/part-1/slide-08.webp",
+          "/slides/modul-2/part-1/slide-09.webp",
+          "/slides/modul-2/part-1/slide-10.webp",
+          "/slides/modul-2/part-1/slide-11.webp",
+          "/slides/modul-2/part-1/slide-12.webp",
+          "/slides/modul-2/part-1/slide-13.webp",
+          "/slides/modul-2/part-1/slide-14.webp",
+          "/slides/modul-2/part-1/slide-15.webp"
+        ]
+      },
+      {
+        "partNumber": 2,
+        "title": "Pola Hidup Sehat & Kebugaran",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-2/part-2/slide-01.webp",
+          "/slides/modul-2/part-2/slide-02.webp",
+          "/slides/modul-2/part-2/slide-03.webp",
+          "/slides/modul-2/part-2/slide-04.webp",
+          "/slides/modul-2/part-2/slide-05.webp",
+          "/slides/modul-2/part-2/slide-06.webp",
+          "/slides/modul-2/part-2/slide-07.webp",
+          "/slides/modul-2/part-2/slide-08.webp",
+          "/slides/modul-2/part-2/slide-09.webp",
+          "/slides/modul-2/part-2/slide-10.webp",
+          "/slides/modul-2/part-2/slide-11.webp",
+          "/slides/modul-2/part-2/slide-12.webp",
+          "/slides/modul-2/part-2/slide-13.webp",
+          "/slides/modul-2/part-2/slide-14.webp",
+          "/slides/modul-2/part-2/slide-15.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Perubahan Fisik dan Psikologis Kehamilan",
+    "description": "Mengenali dinamika hormonal, fluktuasi emosi, serta strategi menjaga kesehatan mental Bunda.",
+    "icon": "HeartHandshake",
+    "color": "teal",
+    "badgeBg": "#F0FDF4",
+    "badgeBorder": "#DCFCE7",
+    "badgeColor": "#00A389",
+    "videoUrl": "/videos/video-3.mp4",
+    "totalSlideCount": 15,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Perubahan Fisik dan Psikologis",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-3/part-1/slide-01.webp",
+          "/slides/modul-3/part-1/slide-02.webp",
+          "/slides/modul-3/part-1/slide-03.webp",
+          "/slides/modul-3/part-1/slide-04.webp",
+          "/slides/modul-3/part-1/slide-05.webp",
+          "/slides/modul-3/part-1/slide-06.webp",
+          "/slides/modul-3/part-1/slide-07.webp",
+          "/slides/modul-3/part-1/slide-08.webp",
+          "/slides/modul-3/part-1/slide-09.webp",
+          "/slides/modul-3/part-1/slide-10.webp",
+          "/slides/modul-3/part-1/slide-11.webp",
+          "/slides/modul-3/part-1/slide-12.webp",
+          "/slides/modul-3/part-1/slide-13.webp",
+          "/slides/modul-3/part-1/slide-14.webp",
+          "/slides/modul-3/part-1/slide-15.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tanda Bahaya Kehamilan",
+    "description": "Kewaspadaan tanda bahaya seperti perdarahan, preeklamsia, dan indikasi segera ke fasilitas kesehatan.",
+    "icon": "ShieldAlert",
+    "color": "amber",
+    "badgeBg": "#FFFBEB",
+    "badgeBorder": "#FEF3C7",
+    "badgeColor": "#F59E0B",
+    "videoUrl": "/videos/video-4.mp4",
+    "totalSlideCount": 12,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Deteksi Dini Tanda Bahaya Kehamilan",
+        "slideCount": 12,
+        "slides": [
+          "/slides/modul-4/part-1/slide-01.webp",
+          "/slides/modul-4/part-1/slide-02.webp",
+          "/slides/modul-4/part-1/slide-03.webp",
+          "/slides/modul-4/part-1/slide-04.webp",
+          "/slides/modul-4/part-1/slide-05.webp",
+          "/slides/modul-4/part-1/slide-06.webp",
+          "/slides/modul-4/part-1/slide-07.webp",
+          "/slides/modul-4/part-1/slide-08.webp",
+          "/slides/modul-4/part-1/slide-09.webp",
+          "/slides/modul-4/part-1/slide-10.webp",
+          "/slides/modul-4/part-1/slide-11.webp",
+          "/slides/modul-4/part-1/slide-12.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Pemeriksaan Antenatal Care (ANC)",
+    "description": "Pentingnya standar pemeriksaan ANC terpadu (minimal 6 kali) untuk memantau tumbuh kembang janin.",
+    "icon": "Stethoscope",
+    "color": "blue",
+    "badgeBg": "#EFF6FF",
+    "badgeBorder": "#DBEAFE",
+    "badgeColor": "#193963",
+    "videoUrl": "/videos/video-5.mp4",
+    "totalSlideCount": 15,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Pemeriksaan Antenatal Care Rutin",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-5/part-1/slide-01.webp",
+          "/slides/modul-5/part-1/slide-02.webp",
+          "/slides/modul-5/part-1/slide-03.webp",
+          "/slides/modul-5/part-1/slide-04.webp",
+          "/slides/modul-5/part-1/slide-05.webp",
+          "/slides/modul-5/part-1/slide-06.webp",
+          "/slides/modul-5/part-1/slide-07.webp",
+          "/slides/modul-5/part-1/slide-08.webp",
+          "/slides/modul-5/part-1/slide-09.webp",
+          "/slides/modul-5/part-1/slide-10.webp",
+          "/slides/modul-5/part-1/slide-11.webp",
+          "/slides/modul-5/part-1/slide-12.webp",
+          "/slides/modul-5/part-1/slide-13.webp",
+          "/slides/modul-5/part-1/slide-14.webp",
+          "/slides/modul-5/part-1/slide-15.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Persiapan Persalinan (Birth Plan)",
+    "description": "Menyusun rencana persalinan matang, pendamping persalinan, transportasi siaga, dan donor darah.",
+    "icon": "CalendarCheck",
+    "color": "pink",
+    "badgeBg": "#FDF2F4",
+    "badgeBorder": "#FCE7F3",
+    "badgeColor": "#E95585",
+    "videoUrl": "/videos/video-6.mp4",
+    "totalSlideCount": 15,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Perencanaan Persalinan Aman",
+        "slideCount": 15,
+        "slides": [
+          "/slides/modul-6/part-1/slide-01.webp",
+          "/slides/modul-6/part-1/slide-02.webp",
+          "/slides/modul-6/part-1/slide-03.webp",
+          "/slides/modul-6/part-1/slide-04.webp",
+          "/slides/modul-6/part-1/slide-05.webp",
+          "/slides/modul-6/part-1/slide-06.webp",
+          "/slides/modul-6/part-1/slide-07.webp",
+          "/slides/modul-6/part-1/slide-08.webp",
+          "/slides/modul-6/part-1/slide-09.webp",
+          "/slides/modul-6/part-1/slide-10.webp",
+          "/slides/modul-6/part-1/slide-11.webp",
+          "/slides/modul-6/part-1/slide-12.webp",
+          "/slides/modul-6/part-1/slide-13.webp",
+          "/slides/modul-6/part-1/slide-14.webp",
+          "/slides/modul-6/part-1/slide-15.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Masa Nifas dan Menyusui",
+    "description": "Perawatan luka perineum/caesar, kebersihan diri masa nifas, inisiasi menyusu dini, dan manajemen ASI.",
+    "icon": "Smile",
+    "color": "purple",
+    "badgeBg": "#F5F3FF",
+    "badgeBorder": "#EDE9FE",
+    "badgeColor": "#7C6CB5",
+    "videoUrl": "/videos/video-7.mp4",
+    "totalSlideCount": 13,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Perawatan Masa Nifas & Menyusui",
+        "slideCount": 13,
+        "slides": [
+          "/slides/modul-7/part-1/slide-01.webp",
+          "/slides/modul-7/part-1/slide-02.webp",
+          "/slides/modul-7/part-1/slide-03.webp",
+          "/slides/modul-7/part-1/slide-04.webp",
+          "/slides/modul-7/part-1/slide-05.webp",
+          "/slides/modul-7/part-1/slide-06.webp",
+          "/slides/modul-7/part-1/slide-07.webp",
+          "/slides/modul-7/part-1/slide-08.webp",
+          "/slides/modul-7/part-1/slide-09.webp",
+          "/slides/modul-7/part-1/slide-10.webp",
+          "/slides/modul-7/part-1/slide-11.webp",
+          "/slides/modul-7/part-1/slide-12.webp",
+          "/slides/modul-7/part-1/slide-13.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Perawatan Bayi Baru Lahir",
+    "description": "Perawatan tali pusat, memandikan bayi, mengenali pola tidur, jadwal imunisasi, dan tanda bahaya bayi baru lahir.",
+    "icon": "Sparkles",
+    "color": "teal",
+    "badgeBg": "#F0FDF4",
+    "badgeBorder": "#DCFCE7",
+    "badgeColor": "#00A389",
+    "videoUrl": "/videos/video-8.mp4",
+    "totalSlideCount": 13,
+    "parts": [
+      {
+        "partNumber": 1,
+        "title": "Perawatan Esensial Bayi Baru Lahir",
+        "slideCount": 13,
+        "slides": [
+          "/slides/modul-8/part-1/slide-01.webp",
+          "/slides/modul-8/part-1/slide-02.webp",
+          "/slides/modul-8/part-1/slide-03.webp",
+          "/slides/modul-8/part-1/slide-04.webp",
+          "/slides/modul-8/part-1/slide-05.webp",
+          "/slides/modul-8/part-1/slide-06.webp",
+          "/slides/modul-8/part-1/slide-07.webp",
+          "/slides/modul-8/part-1/slide-08.webp",
+          "/slides/modul-8/part-1/slide-09.webp",
+          "/slides/modul-8/part-1/slide-10.webp",
+          "/slides/modul-8/part-1/slide-11.webp",
+          "/slides/modul-8/part-1/slide-12.webp",
+          "/slides/modul-8/part-1/slide-13.webp"
+        ]
+      }
+    ]
+  }
+]

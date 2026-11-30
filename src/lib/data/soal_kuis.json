@@ -1,0 +1,1779 @@
+{
+  "preTest": {
+    "id": "pre-test",
+    "title": "Pre-Test MOOC Edukasi Perinatal",
+    "description": "Evaluasi awal untuk mengetahui tingkat pengetahuan Bunda sebelum memulai rangkaian materi pembelajaran.",
+    "durationMinutes": 15,
+    "passingScore": 70,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Kehamilan normal pada manusia umumnya berlangsung selama sekitar...",
+        "options": [
+          {
+            "id": "A",
+            "text": "20 minggu"
+          },
+          {
+            "id": "B",
+            "text": "28 minggu"
+          },
+          {
+            "id": "C",
+            "text": "32 minggu"
+          },
+          {
+            "id": "D",
+            "text": "40 minggu (280 hari)"
+          }
+        ],
+        "correctAnswer": "D",
+        "explanation": "Usia kehamilan normal (aterm) dihitung dari Hari Pertama Haid Terakhir (HPHT) rata-rata berlangsung 37–42 minggu, dengan rerata 40 minggu."
+      },
+      {
+        "id": 2,
+        "question": "Tujuan utama dari pemeriksaan antenatal care (ANC) rutin adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Mengetahui jenis kelamin bayi semata"
+          },
+          {
+            "id": "B",
+            "text": "Menentukan tanggal pasti persalinan tanpa indikasi medis"
+          },
+          {
+            "id": "C",
+            "text": "Memantau kesehatan optimal ibu dan perkembangan janin serta deteksi dini risiko"
+          },
+          {
+            "id": "D",
+            "text": "Memperkirakan berat badan bayi secara kasar saja"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "ANC komprehensif bertujuan menjaga kesehatan fisik dan mental ibu, mendeteksi kelainan atau komplikasi sejak dini, serta mempersiapkan kelahiran aman."
+      },
+      {
+        "id": 3,
+        "question": "Manakah di bawah ini yang merupakan salah satu tanda bahaya kehamilan yang memerlukan rujukan segera?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Nafsu makan sedikit meningkat"
+          },
+          {
+            "id": "B",
+            "text": "Perdarahan dari jalan lahir (pervaginam)"
+          },
+          {
+            "id": "C",
+            "text": "Janin bergerak aktif dan teratur"
+          },
+          {
+            "id": "D",
+            "text": "Berat badan bertambah sesuai usia kehamilan"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Perdarahan dari jalan lahir pada usia kehamilan berapapun merupakan tanda bahaya mutlak yang menandakan ancaman keguguran atau gangguan plasenta."
+      },
+      {
+        "id": 4,
+        "question": "Asam folat yang dikonsumsi pada masa awal kehamilan memiliki fungsi primer untuk...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Meningkatkan nafsu makan ibu berlebihan"
+          },
+          {
+            "id": "B",
+            "text": "Menurunkan denyut jantung janin"
+          },
+          {
+            "id": "C",
+            "text": "Mencegah kelainan cacat tabung saraf janin (Neural Tube Defects/Spina Bifida)"
+          },
+          {
+            "id": "D",
+            "text": "Menghentikan seluruh kontraksi rahim"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Asam folat sangat penting dalam fase organogenesis awal untuk menutup tabung saraf janin secara sempurna."
+      },
+      {
+        "id": 5,
+        "question": "Sensasi gerakan janin (quickening) umumnya mulai dirasakan pertama kali oleh ibu primigravida pada usia kehamilan...",
+        "options": [
+          {
+            "id": "A",
+            "text": "4–6 minggu"
+          },
+          {
+            "id": "B",
+            "text": "8–10 minggu"
+          },
+          {
+            "id": "C",
+            "text": "16–20 minggu"
+          },
+          {
+            "id": "D",
+            "text": "32–34 minggu"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Ibu hamil pertama umumnya merasakan gerakan lembut janin antara minggu ke-16 hingga ke-20 kehamilan."
+      },
+      {
+        "id": 6,
+        "question": "Persiapan persalinan terencana yang esensial sesuai standar Kemenkes meliputi...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Hanya membeli perlengkapan baju bayi"
+          },
+          {
+            "id": "B",
+            "text": "Menentukan faskes persalinan, penolong kompeten, tabungan dana, transportasi, dan calon pendonor darah"
+          },
+          {
+            "id": "C",
+            "text": "Mengurangi asupan makan agar bayi berukuran kecil"
+          },
+          {
+            "id": "D",
+            "text": "Menghindari pemeriksaan dokter atau bidan menjelang melahirkan"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Program P4K (Program Perencanaan Persalinan dan Pencegahan Komplikasi) mewajibkan kesiapan tempat, tenaga penolong, transportasi, dan donor darah siaga."
+      },
+      {
+        "id": 7,
+        "question": "Inisiasi Menyusu Dini (IMD) pada bayi baru lahir sebaiknya dilakukan pada waktu...",
+        "options": [
+          {
+            "id": "A",
+            "text": "24 jam setelah proses kelahiran selesai"
+          },
+          {
+            "id": "B",
+            "text": "Setelah ibu dan bayi diperbolehkan pulang ke rumah"
+          },
+          {
+            "id": "C",
+            "text": "Dalam 1 jam pertama kehidupan melalui kontak kulit ke kulit (skin-to-skin)"
+          },
+          {
+            "id": "D",
+            "text": "Setelah bayi dimandikan hingga bersih"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "IMD dilakukan minimal 1 jam pertama pasca persalinan dengan kontak langsung dada ibu dan bayi untuk merangsang refleks hisap dan imunoglobulin kolostrum."
+      },
+      {
+        "id": 8,
+        "question": "Aktivitas fisik yang dianjurkan bagi ibu hamil dengan kondisi sehat tanpa penyulit adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Istirahat total di tempat tidur tanpa bergerak"
+          },
+          {
+            "id": "B",
+            "text": "Hanya tidur 4 jam sehari"
+          },
+          {
+            "id": "C",
+            "text": "Aktivitas fisik intensitas ringan hingga sedang secara teratur seperti jalan kaki atau senam hamil"
+          },
+          {
+            "id": "D",
+            "text": "Mengurangi minum air putih agar tidak sering buang air kecil"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Olahraga ringan-sedang 150 menit per minggu menjaga kelenturan otot dasar panggul dan kesehatan kardiovaskular ibu."
+      },
+      {
+        "id": 9,
+        "question": "Tanda pasti dimulainya proses persalinan (inpartu) ditandai oleh...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Mual dan muntah di pagi hari"
+          },
+          {
+            "id": "B",
+            "text": "Demam tinggi mendadak"
+          },
+          {
+            "id": "C",
+            "text": "Kontraksi rahim teratur, semakin lama semakin sering dan kuat, disertai keluarnya lendir darah"
+          },
+          {
+            "id": "D",
+            "text": "Batuk berdahak di malam hari"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Kontraksi his yang teratur (minimal 2-3 kali dalam 10 menit berdurasi >40 detik) dan penipisan/pembukaan serviks adalah tanda persalinan sejati."
+      },
+      {
+        "id": 10,
+        "question": "Peran optimal suami selama masa kehamilan istri tercermin dalam bentuk...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Menunggu pasif di rumah tanpa mendampingi"
+          },
+          {
+            "id": "B",
+            "text": "Memberikan dukungan emosional, mendampingi ANC, dan siap siaga (Suami SIAGA)"
+          },
+          {
+            "id": "C",
+            "text": "Mengambil keputusan sepihak tanpa mendengar keluhan istri"
+          },
+          {
+            "id": "D",
+            "text": "Menyerahkan seluruh urusan kesehatan kepada ibu sendiri"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Konsep Suami SIAGA (Siap, Antar, Jaga) terbukti menurunkan angka komplikasi dan kecemasan psikologis ibu hamil primigravida."
+      }
+    ]
+  },
+  "moduleQuizzes": [
+    {
+      "moduleId": 1,
+      "moduleTitle": "Konsep Dasar Kehamilan",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 101,
+          "question": "Tempat terjadinya proses fertilisasi (pertemuan sel sperma dan ovum) normal adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dinding Rahim (Cavum Uteri)"
+            },
+            {
+              "id": "B",
+              "text": "Saluran Vagina"
+            },
+            {
+              "id": "C",
+              "text": "Saluran Tuba Falopi (Ampulla)"
+            },
+            {
+              "id": "D",
+              "text": "Leher Rahim (Serviks)"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Pembuahan sel telur oleh sperma berlangsung di sepertiga luar saluran tuba falopi sebelum hasil konsepsi berimplantasi di dinding rahim."
+        },
+        {
+          "id": 102,
+          "question": "Hasil pembuahan berkembang dari fase embrio menjadi janin (fetus) secara medis terjadi pada usia sekitar...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Minggu ke-2"
+            },
+            {
+              "id": "B",
+              "text": "Minggu ke-4"
+            },
+            {
+              "id": "C",
+              "text": "Minggu ke-8 akhir / minggu ke-9 awal"
+            },
+            {
+              "id": "D",
+              "text": "Minggu ke-20"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Setelah minggu ke-8 pasca pembuahan, struktur organ dasar telah terbentuk dan embrio resmi disebut sebagai janin (fetus)."
+        },
+        {
+          "id": 103,
+          "question": "Trimester pertama kehamilan berlangsung sejak awal pembuahan hingga usia...",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 minggu"
+            },
+            {
+              "id": "B",
+              "text": "12–13 minggu"
+            },
+            {
+              "id": "C",
+              "text": "20 minggu"
+            },
+            {
+              "id": "D",
+              "text": "28 minggu"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Trimester 1: 0–12 minggu; Trimester 2: 13–27 minggu; Trimester 3: 28–40+ minggu."
+        },
+        {
+          "id": 104,
+          "question": "Organ tubuh wanita yang berfungsi sebagai tempat utama tumbuh dan berkembangnya janin adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ovarium (Indung Telur)"
+            },
+            {
+              "id": "B",
+              "text": "Uterus (Rahim)"
+            },
+            {
+              "id": "C",
+              "text": "Vagina"
+            },
+            {
+              "id": "D",
+              "text": "Vesika Urinaria (Kandung Kemih)"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Rahim memiliki lapisan miometrium dan endometrium yang mampu membesar ribuan kali lipat untuk melindungi dan menutrisi janin."
+        },
+        {
+          "id": 105,
+          "question": "Hormon utama yang meningkat pesat pada awal kehamilan dan dideteksi pada tes kehamilan urin (test pack) adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Insulin"
+            },
+            {
+              "id": "B",
+              "text": "Tiroksin"
+            },
+            {
+              "id": "C",
+              "text": "human Chorionic Gonadotropin (hCG)"
+            },
+            {
+              "id": "D",
+              "text": "Adrenalin"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Hormon hCG disekresikan oleh sel sinsitiotrofoblas plasenta segera setelah implantasi berhasil."
+        }
+      ]
+    },
+    {
+      "moduleId": 2,
+      "moduleTitle": "Nutrisi dan Gaya Hidup Sehat pada Ibu Hamil",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 201,
+          "question": "Zat gizi mikro yang sangat penting untuk mencegah terjadinya anemia defisiensi besi pada ibu hamil adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kalsium"
+            },
+            {
+              "id": "B",
+              "text": "Vitamin C saja"
+            },
+            {
+              "id": "C",
+              "text": "Zat Besi (Fe)"
+            },
+            {
+              "id": "D",
+              "text": "Yodium"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Zat besi diperlukan untuk pembentukan hemoglobin ekstra guna menyuplai oksigen ke janin dan mencegah perdarahan pasca salin."
+        },
+        {
+          "id": 202,
+          "question": "Pola makan yang paling dianjurkan bagi ibu hamil sesuai panduan 'Isi Piringku' Kemenkes adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Makanan cepat saji tinggi garam"
+            },
+            {
+              "id": "B",
+              "text": "Gizi seimbang beranekaragam (karbohidrat, protein hewani-nabati, sayur, dan buah)"
+            },
+            {
+              "id": "C",
+              "text": "Minuman bersoda dingin"
+            },
+            {
+              "id": "D",
+              "text": "Diet ketat tanpa karbohidrat sama sekali"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Ibu hamil membutuhkan makronutrien dan mikronutrien seimbang untuk metabolisme tubuh dan pertumbuhan seluler janin."
+        },
+        {
+          "id": 203,
+          "question": "Kebutuhan asupan cairan harian minimal bagi ibu hamil yang dianjurkan adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "500 ml per hari"
+            },
+            {
+              "id": "B",
+              "text": "1 liter per hari"
+            },
+            {
+              "id": "C",
+              "text": "2 hingga 3 liter (8–12 gelas) per hari"
+            },
+            {
+              "id": "D",
+              "text": "5 liter per hari"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cairan cukup mencegah konstipasi, dehidrasi, infeksi saluran kemih, dan menjaga volume cairan ketuban."
+        },
+        {
+          "id": 204,
+          "question": "Protein hewani seperti telur, ikan, daging, dan susu memiliki manfaat utama dalam...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Menurunkan kadar gula darah secara drastis"
+            },
+            {
+              "id": "B",
+              "text": "Membangun jaringan tubuh, organ vital, dan perkembangan otak janin"
+            },
+            {
+              "id": "C",
+              "text": "Menghilangkan seluruh nafsu makan"
+            },
+            {
+              "id": "D",
+              "text": "Mengurangi kontraksi otot normal"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Asam amino esensial dari protein hewani adalah bahan baku utama pembentukan jaringan sel janin dan plasenta."
+        },
+        {
+          "id": 205,
+          "question": "Konsumsi minuman berkafein (seperti kopi dan teh pekat) pada ibu hamil sebaiknya...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Diperbanyak hingga 5 cangkir sehari"
+            },
+            {
+              "id": "B",
+              "text": "Dibatasi (maksimal 200 mg kafein per hari atau 1 cangkir kecil)"
+            },
+            {
+              "id": "C",
+              "text": "Bebas tanpa aturan batas"
+            },
+            {
+              "id": "D",
+              "text": "Wajib diminum sebelum tidur"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kafein berlebih dapat menembus plasenta, meningkatkan denyut jantung janin, dan menghambat penyerapan zat besi."
+        }
+      ]
+    },
+    {
+      "moduleId": 3,
+      "moduleTitle": "Perubahan Fisik dan Psikologis Kehamilan",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 301,
+          "question": "Keluhan mual dan muntah (morning sickness) fisiologis paling sering dialami pada masa...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Trimester III (menjelang persalinan)"
+            },
+            {
+              "id": "B",
+              "text": "Trimester I (minggu ke-6 hingga ke-12)"
+            },
+            {
+              "id": "C",
+              "text": "Trimester II saja"
+            },
+            {
+              "id": "D",
+              "text": "Setelah proses kelahiran"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Peningkatan tajam hormon hCG dan estrogen pada trimester pertama memicu sensitivitas reseptor mual di lambung."
+        },
+        {
+          "id": 302,
+          "question": "Perubahan mood yang fluktuatif atau mudah cemas pada awal kehamilan merupakan hal yang...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tidak normal dan tanda kelemahan diri"
+            },
+            {
+              "id": "B",
+              "text": "Wajar karena pengaruh adaptasi hormonal dan perubahan peran baru"
+            },
+            {
+              "id": "C",
+              "text": "Pasti berujung pada depresi berat"
+            },
+            {
+              "id": "D",
+              "text": "Sama sekali tidak pernah dialami ibu hamil"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Fluktuasi neurotransmitter akibat hormon kehamilan dan adaptasi psikologis primigravida merupakan respons alamiah."
+        },
+        {
+          "id": 303,
+          "question": "Keluhan nyeri punggung bawah (low back pain) selama trimester 2 dan 3 dapat dikurangi dengan...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tidur telungkup menekan perut"
+            },
+            {
+              "id": "B",
+              "text": "Menjaga postur tubuh ergonomis, alas kaki datar, dan senam relaksasi"
+            },
+            {
+              "id": "C",
+              "text": "Tidak bergerak sama sekali seharian"
+            },
+            {
+              "id": "D",
+              "text": "Mengangkat benda berat sendirian"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Postur tubuh yang baik menstabilkan pergeseran titik gravitasi tubuh akibat pembesaran rahim."
+        },
+        {
+          "id": 304,
+          "question": "Kenaikan berat badan selama kehamilan sebaiknya...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ditekan sekecil mungkin agar tidak gemuk"
+            },
+            {
+              "id": "B",
+              "text": "Bertambah secara bertahap sesuai rentang Indeks Massa Tubuh (IMT) pra-hamil"
+            },
+            {
+              "id": "C",
+              "text": "Turun secara drastis"
+            },
+            {
+              "id": "D",
+              "text": "Tetap konstan tanpa kenaikan 1 kg pun"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kenaikan berat badan bertahap (rata-rata 11.5–16 kg untuk IMT normal) mendukung perkembangan janin dan cadangan laktasi."
+        },
+        {
+          "id": 305,
+          "question": "Posisi tidur yang paling dianjurkan bagi ibu hamil pada usia trimester kedua dan ketiga adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Telentang lurus berjam-jam"
+            },
+            {
+              "id": "B",
+              "text": "Miring ke sisi kiri dengan ganjalan bantal di antara lutut"
+            },
+            {
+              "id": "C",
+              "text": "Tengkurap menumpu perut"
+            },
+            {
+              "id": "D",
+              "text": "Duduk tegak sepanjang malam"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Tidur miring ke kiri melancarkan sirkulasi pembuluh darah vena cava inferior sehingga pasokan oksigen ke janin optimal."
+        }
+      ]
+    },
+    {
+      "moduleId": 4,
+      "moduleTitle": "Tanda Bahaya Kehamilan",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 401,
+          "question": "Perdarahan merah segar atau bercak disertai kram hebat pada kehamilan muda merupakan tanda bahaya dari...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Proses fisiologis yang tidak perlu diperiksa"
+            },
+            {
+              "id": "B",
+              "text": "Ancaman abortus (keguguran) atau kehamilan ektopik"
+            },
+            {
+              "id": "C",
+              "text": "Pertanda janin laki-laki"
+            },
+            {
+              "id": "D",
+              "text": "Efek samping vitamin biasa"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Perdarahan trimester 1 wajib dievaluasi oleh tenaga kesehatan untuk mendeteksi ancaman keguguran atau kehamilan di luar rahim."
+        },
+        {
+          "id": 402,
+          "question": "Sakit kepala berat yang tidak mereda, pandangan berkunang-kunang, dan bengkak mendadak pada wajah dan tangan mengindikasikan...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gejala flu ringan"
+            },
+            {
+              "id": "B",
+              "text": "Tanda bahaya Preeklampsia (keracunan kehamilan)"
+            },
+            {
+              "id": "C",
+              "text": "Kelelahan biasa tanpa bahaya"
+            },
+            {
+              "id": "D",
+              "text": "Reaksi alergi makanan"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Trias preeklampsia (hipertensi, proteinuria, dan edema sistemik) berbahaya bagi ibu dan janin serta dapat memicu kejang (eklampsia)."
+        },
+        {
+          "id": 403,
+          "question": "Keluarnya cairan jernih berbau khas dari jalan lahir sebelum terjadi tanda-tanda inpartu dikenal sebagai...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Keputihan fisiologis biasa"
+            },
+            {
+              "id": "B",
+              "text": "Ketuban Pecah Dini (KPD) yang berisiko infeksi"
+            },
+            {
+              "id": "C",
+              "text": "Air kencing yang tidak tertahan"
+            },
+            {
+              "id": "D",
+              "text": "Keringat berlebih di area panggul"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Ketuban pecah dini menghilangkan pelindung steril janin dan meningkatkan risiko infeksi intrauterin serta gawat janin."
+        },
+        {
+          "id": 404,
+          "question": "Frekuensi normal gerakan janin yang harus dipantau ibu hamil trimester 3 minimal adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "1 kali dalam 24 jam"
+            },
+            {
+              "id": "B",
+              "text": "Minimal 10 gerakan terasa dalam kurun waktu 12 jam"
+            },
+            {
+              "id": "C",
+              "text": "Tidak perlu dipantau sama sekali"
+            },
+            {
+              "id": "D",
+              "text": "100 kali per jam"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Metode Cardiff 'count to ten' mengharuskan ibu merasakan minimal 10 tendangan/gerakan janin aktif dalam 12 jam."
+        },
+        {
+          "id": 405,
+          "question": "Langkah pertama yang harus segera dilakukan keluarga jika ibu hamil mengalami tanda bahaya adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Menunggu di rumah selama 3 hari untuk observasi"
+            },
+            {
+              "id": "B",
+              "text": "Memberikan jamu tradisional pelancar"
+            },
+            {
+              "id": "C",
+              "text": "Segera membawa ibu ke fasilitas pelayanan kesehatan terdekat (Puskesmas/RS/Bidan)"
+            },
+            {
+              "id": "D",
+              "text": "Memijat perut ibu dengan kencang"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Penanganan cepat oleh tenaga kesehatan kompeten merupakan kunci utama menurunkan morbiditas dan mortalitas maternal."
+        }
+      ]
+    },
+    {
+      "moduleId": 5,
+      "moduleTitle": "Pemeriksaan Antenatal Care (ANC)",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 501,
+          "question": "Sesuai standar terbaru Kementerian Kesehatan RI, frekuensi minimal pemeriksaan ANC selama kehamilan adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "2 kali selama kehamilan"
+            },
+            {
+              "id": "B",
+              "text": "Minimal 6 kali (1x Trimester I, 2x Trimester II, 3x Trimester III)"
+            },
+            {
+              "id": "C",
+              "text": "Hanya saat hendak melahirkan saja"
+            },
+            {
+              "id": "D",
+              "text": "12 kali setiap minggu berturut-turut"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kemenkes menetapkan standar ANC 6 kali (minimal 2 kali oleh dokter dengan USG pada trimester 1 dan trimester 3)."
+        },
+        {
+          "id": 502,
+          "question": "Buku Kesehatan Ibu dan Anak (Buku KIA) yang dibagikan saat ANC berfungsi sebagai...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Hiasan dokumen rumah tangga"
+            },
+            {
+              "id": "B",
+              "text": "Buku catatan medis terpadu, alat edukasi, dan panduan pemantauan tumbuh kembang anak"
+            },
+            {
+              "id": "C",
+              "text": "Kuitansi pembayaran rawat inap"
+            },
+            {
+              "id": "D",
+              "text": "Buku yang hanya boleh dibaca oleh petugas medis"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Buku KIA wajib dibawa setiap kali berkunjung ke fasilitas kesehatan untuk pencatatan riwayat kesehatan yang berkesinambungan."
+        },
+        {
+          "id": 503,
+          "question": "Imunisasi Tetanus Difteri (Td/TT) yang diberikan kepada ibu hamil bertujuan untuk...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mencegah tetanus neonatorum pada bayi baru lahir dan infeksi tetanus pada ibu"
+            },
+            {
+              "id": "B",
+              "text": "Mencegah mual muntah kehamilan"
+            },
+            {
+              "id": "C",
+              "text": "Menggantikan kebutuhan nutrisi makanan"
+            },
+            {
+              "id": "D",
+              "text": "Menghilangkan rasa sakit saat kontraksi"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Antibodi tetanus dari ibu ditransfer melalui plasenta untuk melindungi bayi dari tetanus neonatorum saat pemotongan tali pusat."
+        },
+        {
+          "id": 504,
+          "question": "Pemeriksaan laboratorium terstandar (triple eliminasi) saat ANC bertujuan mendeteksi dini penyakit...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Flu, batuk, dan asma"
+            },
+            {
+              "id": "B",
+              "text": "HIV, Sifilis, dan Hepatitis B agar tidak menular ke janin"
+            },
+            {
+              "id": "C",
+              "text": "Kolesterol, asam urat, dan radang usus"
+            },
+            {
+              "id": "D",
+              "text": "Alergi debu dan sinusitis"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Program Triple Eliminasi Kemenkes RI melindungi generasi penerus dari penularan vertikal HIV, Sifilis, dan Hepatitis B."
+        },
+        {
+          "id": 505,
+          "question": "Anjuran konsumsi Tablet Tambah Darah (TTD) bagi ibu hamil selama masa kehamilan minimal sebanyak...",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 tablet saja"
+            },
+            {
+              "id": "B",
+              "text": "Minimal 90 tablet selama masa kehamilan diminum 1 tablet setiap hari"
+            },
+            {
+              "id": "C",
+              "text": "Hanya saat merasa pusing"
+            },
+            {
+              "id": "D",
+              "text": "Tidak boleh diminum sama sekali"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Konsumsi minimal 90 tablet zat besi dan asam folat memastikan simpanan zat besi maternal cukup hingga masa persalinan."
+        }
+      ]
+    },
+    {
+      "moduleId": 6,
+      "moduleTitle": "Persiapan Persalinan (Birth Plan)",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 601,
+          "question": "Penyusunan Rencana Persalinan (Birth Plan) yang matang memberikan manfaat utama...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Menjamin tanggal lahir bayi sesuai hari libur"
+            },
+            {
+              "id": "B",
+              "text": "Mempersiapkan lokasi, penolong kompeten, biaya, dan antisipasi komplikasi secara tenang"
+            },
+            {
+              "id": "C",
+              "text": "Menghilangkan rasa sakit persalinan secara total tanpa medis"
+            },
+            {
+              "id": "D",
+              "text": "Menggantikan peran bidan dan dokter"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Rencana persalinan yang terkomunikasikan dengan baik mengurangi keterlambatan penanganan (tiga terlambat)."
+        },
+        {
+          "id": 602,
+          "question": "Mengapa penting menyiapkan calon pendonor darah yang memiliki golongan darah sama sejak masa kehamilan?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sebagai syarat administrasi kependudukan saja"
+            },
+            {
+              "id": "B",
+              "text": "Mengantisipasi kebutuhan transfusi darah darurat jika terjadi perdarahan pasca persalinan"
+            },
+            {
+              "id": "C",
+              "text": "Untuk disumbangkan ke rumah sakit lain"
+            },
+            {
+              "id": "D",
+              "text": "Tidak ada manfaat medisnya"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Perdarahan pasca salin (HPP) merupakan salah satu penyebab utama kematian ibu; ketersediaan donor siaga menyelamatkan nyawa."
+        },
+        {
+          "id": 603,
+          "question": "Kriteria kesiapan sarana transportasi menuju tempat persalinan adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Menunggu angkutan umum yang lewat saat mules"
+            },
+            {
+              "id": "B",
+              "text": "Kendaraan yang dipastikan siap pakai 24 jam dengan kontak pengemudi siaga"
+            },
+            {
+              "id": "C",
+              "text": "Cukup berjalan kaki berapapun jaraknya"
+            },
+            {
+              "id": "D",
+              "text": "Hanya menggunakan ambulans mewah"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kesiapan kendaraan mencegah keterlambatan kedua dalam rujukan (terlambat mencapai fasilitas pelayanan kesehatan)."
+        },
+        {
+          "id": 604,
+          "question": "Dukungan fisik dan emosional yang dapat diberikan pendamping (suami/keluarga) di kamar bersalin adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mencela rasa sakit ibu"
+            },
+            {
+              "id": "B",
+              "text": "Memberi sentuhan pijatan lembut, membantu relaksasi napas, dan mengucapkan kata afirmasi positif"
+            },
+            {
+              "id": "C",
+              "text": "Bermain ponsel tanpa memedulikan ibu"
+            },
+            {
+              "id": "D",
+              "text": "Memaksa ibu mengejan sebelum pembukaan lengkap"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Pendampingan yang suportif menurunkan hormon stres, memicu hormon oksitosin, dan mempercepat proses kemajuan persalinan."
+        },
+        {
+          "id": 605,
+          "question": "Perbedaan kontraksi asli (inpartu) dengan kontraksi palsu (Braxton Hicks) adalah kontraksi asli...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Hanya terjadi di perut bagian atas dan hilang saat berjalan"
+            },
+            {
+              "id": "B",
+              "text": "Semakin teratur frekuensinya, interval semakin rapat, durasi semakin panjang, dan bertambah kuat"
+            },
+            {
+              "id": "C",
+              "text": "Tidak menimbulkan pembukaan jalan lahir sama sekali"
+            },
+            {
+              "id": "D",
+              "text": "Hanya terasa sekali dalam sehari"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kontraksi persalinan sejati menyebabkan pelunakan, penipisan, dan pembukaan leher rahim secara progresif."
+        }
+      ]
+    },
+    {
+      "moduleId": 7,
+      "moduleTitle": "Masa Nifas dan Menyusui",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 701,
+          "question": "ASI pertama yang berwarna kekuningan dan kental (Kolostrum) memiliki keunggulan utama yaitu...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Basi dan harus diperas lalu dibuang"
+            },
+            {
+              "id": "B",
+              "text": "Kaya akan antibodi (IgA), zat kekebalan tubuh, dan protein pelindung infeksi"
+            },
+            {
+              "id": "C",
+              "text": "Hanya mengandung air tanpa nutrisi"
+            },
+            {
+              "id": "D",
+              "text": "Menyebabkan bayi kembung"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kolostrum merupakan 'imunisasi pertama' alami bagi bayi yang melapisi saluran pencernaan bayi baru lahir dari kuman patogen."
+        },
+        {
+          "id": 702,
+          "question": "Definisi dari Pemberian ASI Eksklusif adalah pemberian...",
+          "options": [
+            {
+              "id": "A",
+              "text": "ASI ditambah air putih dan madu sejak lahir"
+            },
+            {
+              "id": "B",
+              "text": "Hanya ASI saja tanpa makanan atau cairan lain (kecuali obat/vitamin) hingga bayi berusia 6 bulan"
+            },
+            {
+              "id": "C",
+              "text": "ASI diselingi susu formula agar cepat kenyang"
+            },
+            {
+              "id": "D",
+              "text": "ASI sampai usia 1 bulan saja"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "ASI eksklusif 6 bulan memenuhi seluruh kebutuhan nutrisi, cairan, dan imunitas bayi secara sempurna."
+        },
+        {
+          "id": 703,
+          "question": "Perawatan payudara (breast care) dan teknik pelekatan yang benar saat menyusui bertujuan untuk...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mencegah puting lecet, melancarkan aliran ASI, dan mencegah bendungan ASI"
+            },
+            {
+              "id": "B",
+              "text": "Menghentikan produksi ASI lebih cepat"
+            },
+            {
+              "id": "C",
+              "text": "Membuat bayi jarang menyusu"
+            },
+            {
+              "id": "D",
+              "text": "Mengubah warna ASI menjadi bening"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Pelekatan dagu menempel payudara dan sebagian besar areola masuk ke mulut bayi menjamin pengeluaran ASI efektif tanpa nyeri puting."
+        },
+        {
+          "id": 704,
+          "question": "Tanda bahaya pada masa nifas yang memerlukan penanganan medis segera meliputi...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Pengeluaran cairan darah nifas yang perlahan memudar warnanya"
+            },
+            {
+              "id": "B",
+              "text": "Perdarahan hebat membasahi lebih dari 2 pembalut dalam 1 jam, berbau busuk, atau demam tinggi"
+            },
+            {
+              "id": "C",
+              "text": "Rasa haus setelah menyusui"
+            },
+            {
+              "id": "D",
+              "text": "Keinginan untuk tidur siang"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Perdarahan banyak atau cairan berbau busuk menandakan adanya sisa plasenta atau infeksi endometritis nifas."
+        },
+        {
+          "id": 705,
+          "question": "Kondisi emosi labil, mudah menangis, dan cemas pada hari ke-3 hingga ke-10 pasca salin yang membaik dengan dukungan keluarga disebut...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gangguan jiwa permanen"
+            },
+            {
+              "id": "B",
+              "text": "Postpartum Baby Blues yang bersifat transien (sementara)"
+            },
+            {
+              "id": "C",
+              "text": "Reaksi kepura-puraan"
+            },
+            {
+              "id": "D",
+              "text": "Gejala demam nifas biasa"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Baby blues dialami hingga 80% ibu baru akibat perubahan drastis hormon pasca salin dan kelelahan; dukungan suami sangat membantu."
+        }
+      ]
+    },
+    {
+      "moduleId": 8,
+      "moduleTitle": "Perawatan Bayi Baru Lahir",
+      "passingScore": 80,
+      "questions": [
+        {
+          "id": 801,
+          "question": "Cara paling efektif untuk menjaga kehangatan bayi baru lahir dan mencegah hipotermia di rumah adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Menjemur bayi di bawah terik matahari tengah hari"
+            },
+            {
+              "id": "B",
+              "text": "Kontak kulit ke kulit (Metode Kanguru), memakaikan pakaian hangat, dan topi kepala"
+            },
+            {
+              "id": "C",
+              "text": "Memandikan bayi dengan air dingin berulang kali"
+            },
+            {
+              "id": "D",
+              "text": "Meletakkan bayi di dekat kipas angin kencang"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kepala bayi merupakan area pelepasan panas terbesar; metode kanguru menyalurkan panas alami tubuh ibu secara stabil."
+        },
+        {
+          "id": 802,
+          "question": "Perawatan tali pusat yang benar dan aman sesuai rekomendasi World Health Organization (WHO) adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Membubuhkan abu dapur atau ramuan dedaunan"
+            },
+            {
+              "id": "B",
+              "text": "Menjaga tali pusat tetap bersih dan kering terbuka tanpa dibubuhi zat apapun"
+            },
+            {
+              "id": "C",
+              "text": "Mengoleskan alkohol 70% dan plester ketat setiap jam"
+            },
+            {
+              "id": "D",
+              "text": "Menarik paksa tali pusat agar lekas puput"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Tali pusat cukup dirawat secara kering dan bersih; zat asing atau ramuan justru menjadi media tumbuhnya spora tetanus."
+        },
+        {
+          "id": 803,
+          "question": "Imunisasi Hepatitis B (HB0) sebaiknya diberikan pada bayi baru lahir pada waktu...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Setelah usia bayi 1 tahun"
+            },
+            {
+              "id": "B",
+              "text": "Kurang dari 24 jam setelah lahir (didahului injeksi Vitamin K1 minimal 1 jam sebelumnya)"
+            },
+            {
+              "id": "C",
+              "text": "Saat bayi mulai sekolah"
+            },
+            {
+              "id": "D",
+              "text": "Hanya bila bayi menderita sakit"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Pemberian HB0 <24 jam memberikan perlindungan dini terhadap transmisi vertikal virus Hepatitis B."
+        },
+        {
+          "id": 804,
+          "question": "Salah satu tanda bahaya pada bayi baru lahir yang membutuhkan pertolongan medis darurat segera adalah...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bayi menangis kuat saat lapar"
+            },
+            {
+              "id": "B",
+              "text": "Napas sangat cepat (>60x/menit) disertai tarikan dinding dada ke dalam, merintih, atau bibir kebiruan"
+            },
+            {
+              "id": "C",
+              "text": "Tidur nyenyak setelah kenyang menyusu"
+            },
+            {
+              "id": "D",
+              "text": "Buang air kecil 6 kali sehari"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sesak napas dan retraksi dada merupakan tanda distres pernapasan akut atau pneumonia neonatus yang fatal bila ditunda."
+        },
+        {
+          "id": 805,
+          "question": "Kunjungan Neonatal (KN) standar untuk memeriksa kesehatan bayi baru lahir dilakukan sebanyak minimal...",
+          "options": [
+            {
+              "id": "A",
+              "text": "1 kali saja saat lahir"
+            },
+            {
+              "id": "B",
+              "text": "3 kali (KN 1: 6–48 jam; KN 2: hari ke 3–7; KN 3: hari ke 8–28)"
+            },
+            {
+              "id": "C",
+              "text": "Setiap hari berturut-turut selama sebulan"
+            },
+            {
+              "id": "D",
+              "text": "Hanya jika anak tidak mau menangis"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Tiga kali kunjungan neonatal memastikan pemantauan ikterus (kuning), kenaikan berat badan, dan keberhasilan ASI."
+        }
+      ]
+    }
+  ],
+  "postTest": {
+    "id": "post-test",
+    "title": "Post-Test Kelulusan MOOC Edukasi Perinatal",
+    "description": "Evaluasi akhir komprehensif untuk menguji kelulusan pemahaman Bunda terhadap seluruh modul pembelajaran MOOC SIAP BUNDA.",
+    "durationMinutes": 30,
+    "passingScore": 80,
+    "totalQuestions": 20,
+    "questions": [
+      {
+        "id": 1,
+        "category": "Konsep Dasar Kehamilan",
+        "question": "Berapakah batas usia kehamilan yang menandai berakhirnya periode Trimester Pertama?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Minggu ke-8"
+          },
+          {
+            "id": "B",
+            "text": "Minggu ke-12"
+          },
+          {
+            "id": "C",
+            "text": "Minggu ke-16"
+          },
+          {
+            "id": "D",
+            "text": "Minggu ke-24"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Trimester pertama berakhir pada minggu ke-12 kehamilan di mana seluruh organogenesis awal janin telah selesai."
+      },
+      {
+        "id": 2,
+        "category": "Konsep Dasar Kehamilan",
+        "question": "Proses penanaman hasil konsepsi (blastokista) ke dalam lapisan endometrium dinding rahim disebut...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ovulasi"
+          },
+          {
+            "id": "B",
+            "text": "Fertilisasi"
+          },
+          {
+            "id": "C",
+            "text": "Implantasi (Nidasi)"
+          },
+          {
+            "id": "D",
+            "text": "Menstruasi"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Implantasi atau nidasi biasanya terjadi sekitar 6–7 hari setelah proses fertilisasi di saluran tuba."
+      },
+      {
+        "id": 3,
+        "category": "Konsep Dasar Kehamilan",
+        "question": "Perubahan serviks yang melunak dan tampak kebiruan akibat peningkatan vaskularisasi pada awal kehamilan secara klinis dikenal sebagai tanda...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tanda Chadwick dan Goodell"
+          },
+          {
+            "id": "B",
+            "text": "Tanda Murphy"
+          },
+          {
+            "id": "C",
+            "text": "Tanda Babinski"
+          },
+          {
+            "id": "D",
+            "text": "Tanda McBurney"
+          }
+        ],
+        "correctAnswer": "A",
+        "explanation": "Tanda Chadwick (warna kebiruan) dan Goodell (pelunakan serviks) merupakan tanda dugaan kehamilan akibat pengaruh hormon estrogen."
+      },
+      {
+        "id": 4,
+        "category": "Nutrisi Kehamilan",
+        "question": "Konsumsi tablet zat besi (Fe) sebaiknya diminum bersamaan dengan sari buah yang kaya Vitamin C karena...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Vitamin C membantu meredakan rasa manis tablet"
+          },
+          {
+            "id": "B",
+            "text": "Vitamin C meningkatkan penyerapan (absorpsi) zat besi di saluran pencernaan"
+          },
+          {
+            "id": "C",
+            "text": "Vitamin C mencegah kenaikan berat badan janin"
+          },
+          {
+            "id": "D",
+            "text": "Vitamin C membatalkan efek zat besi"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Suasana asam dari vitamin C mereduksi besi feri menjadi fero yang jauh lebih mudah diserap oleh usus halus."
+      },
+      {
+        "id": 5,
+        "category": "Nutrisi Kehamilan",
+        "question": "Minuman yang sebaiknya dihindari saat mengonsumsi Tablet Tambah Darah karena dapat menghambat penyerapan zat besi adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Air putih matang"
+          },
+          {
+            "id": "B",
+            "text": "Jus jeruk segar"
+          },
+          {
+            "id": "C",
+            "text": "Teh kental, kopi, dan susu berkalsium tinggi"
+          },
+          {
+            "id": "D",
+            "text": "Air kelapa murni"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Tanin dalam teh dan kafein/kalsium bersaing mengikat zat besi sehingga absorbsi zat besi turun drastis."
+      },
+      {
+        "id": 6,
+        "category": "Nutrisi Kehamilan",
+        "question": "Kebutuhan kalori harian ibu hamil pada trimester kedua dan ketiga rata-rata mengalami penambahan sebesar...",
+        "options": [
+          {
+            "id": "A",
+            "text": "50 kkal per hari"
+          },
+          {
+            "id": "B",
+            "text": "Sekitar 300 kkal per hari dari kebutuhan sebelum hamil"
+          },
+          {
+            "id": "C",
+            "text": "2.000 kkal per hari tambahan (makan dua porsi penuh)"
+          },
+          {
+            "id": "D",
+            "text": "Tidak memerlukan penambahan kalori sama sekali"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Ibu hamil tidak perlu 'makan porsi dua orang dewasa', melainkan menambah kualitas nutrisi sekitar 300 kkal per hari."
+      },
+      {
+        "id": 7,
+        "category": "Perubahan Kehamilan",
+        "question": "Garis pigmentasi gelap kecokelatan yang tampak memanjang di tengah perut ibu hamil dari pusar ke pubis disebut...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Striae Gravidarum"
+          },
+          {
+            "id": "B",
+            "text": "Linea Nigra"
+          },
+          {
+            "id": "C",
+            "text": "Melasma Faciei"
+          },
+          {
+            "id": "D",
+            "text": "Eritema Palmaris"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Linea nigra timbul akibat peningkatan hormon Melanosit-Stimulating Hormone (MSH) selama kehamilan."
+      },
+      {
+        "id": 8,
+        "category": "Perubahan Kehamilan",
+        "question": "Konstipasi (sulit buang air besar) yang sering dialami ibu hamil terutama disebabkan oleh pengaruh hormon...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Oksitosin yang memicu kontraksi cepat"
+          },
+          {
+            "id": "B",
+            "text": "Progesteron yang merelaksasikan otot polos usus sehingga peristaltik melambat"
+          },
+          {
+            "id": "C",
+            "text": "Prolaktin yang mengentalkan air seni"
+          },
+          {
+            "id": "D",
+            "text": "Adrenalin yang memicu hiperaktivitas lambung"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Relaksasi otot saluran cerna oleh hormon progesteron memperpanjang waktu transit makanan di usus besar."
+      },
+      {
+        "id": 9,
+        "category": "Tanda Bahaya",
+        "question": "Tanda bahaya kehamilan lanjut yang ditandai dengan perdarahan tanpa rasa nyeri dan darah berwarna merah segar adalah kecurigaan dari...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Solusio Plasenta"
+          },
+          {
+            "id": "B",
+            "text": "Plasenta Previa (plasenta menutupi jalan lahir)"
+          },
+          {
+            "id": "C",
+            "text": "Ruptur Uteri"
+          },
+          {
+            "id": "D",
+            "text": "Erosi Porsio Ringan"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Karakteristik khas plasenta previa adalah perdarahan tanpa rasa nyeri (painless bleeding) pada usia kehamilan >28 minggu."
+      },
+      {
+        "id": 10,
+        "category": "Tanda Bahaya",
+        "question": "Kondisi kejang pada ibu hamil yang didahului tekanan darah tinggi, bengkak ekstrem, dan proteinuria disebut...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Epilepsi turunan"
+          },
+          {
+            "id": "B",
+            "text": "Eklampsia"
+          },
+          {
+            "id": "C",
+            "text": "Tetanus"
+          },
+          {
+            "id": "D",
+            "text": "Sinkop biasa"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Eklampsia adalah kegawatdaruratan obstetri berupa kejang umum yang mengancam nyawa ibu dan janin."
+      },
+      {
+        "id": 11,
+        "category": "Tanda Bahaya",
+        "question": "Bila ibu hamil merasa gerakan janin berkurang drastis atau tidak terasa sama sekali selama 12 jam, tindakan terbaik adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tidur telentang dan menunggu hingga keesokan harinya"
+          },
+          {
+            "id": "B",
+            "text": "Makan makanan manis, merangsang rangsang suara, dan jika tetap sepi segera ke faskes"
+          },
+          {
+            "id": "C",
+            "text": "Meminum obat peluruh kontraksi tanpa resep"
+          },
+          {
+            "id": "D",
+            "text": "Menganggap janin sedang malas bergerak saja"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Penurunan gerakan janin merupakan sinyal awal gawat janin (fetal distress) yang memerlukan pemeriksaan denyut jantung janin (DJJ/CTG)."
+      },
+      {
+        "id": 12,
+        "category": "Antenatal Care (ANC)",
+        "question": "Pemeriksaan USG minimal yang wajib dilakukan oleh dokter pada kehamilan tanpa komplikasi menurut Kemenkes RI adalah pada...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Setiap minggu kehamilan berturut-turut"
+          },
+          {
+            "id": "B",
+            "text": "Trimester I (skrining kehamilan & usia janin) dan Trimester III (skrining persalinan & letak plasenta)"
+          },
+          {
+            "id": "C",
+            "text": "Hanya di ruang bersalin saat persalinan macet"
+          },
+          {
+            "id": "D",
+            "text": "Tidak perlu USG sama sekali jika ibu merasa sehat"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Kemenkes mewajibkan 2 kali pemeriksaan USG oleh dokter: Trimester 1 (memastikan kehamilan intrauterin dan usia gestasi) dan Trimester 3 (taksiran berat janin dan letak plasenta)."
+      },
+      {
+        "id": 13,
+        "category": "Antenatal Care (ANC)",
+        "question": "Nilai batas kadar Hemoglobin (Hb) pada ibu hamil untuk dinyatakan TIDAK anemia pada trimester 1 dan 3 adalah minimal...",
+        "options": [
+          {
+            "id": "A",
+            "text": "8.0 g/dL"
+          },
+          {
+            "id": "B",
+            "text": "9.5 g/dL"
+          },
+          {
+            "id": "C",
+            "text": "11.0 g/dL"
+          },
+          {
+            "id": "D",
+            "text": "14.0 g/dL"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Kriteria WHO menetapkan anemia kehamilan apabila Hb < 11.0 g/dL pada trimester 1 & 3, atau < 10.5 g/dL pada trimester 2."
+      },
+      {
+        "id": 14,
+        "category": "Antenatal Care (ANC)",
+        "question": "Pemeriksaan protein dalam urin pada ibu hamil trimester ketiga dilakukan untuk skrining deteksi...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Diabetes melitus gestasional"
+          },
+          {
+            "id": "B",
+            "text": "Preeklampsia (keracunan kehamilan)"
+          },
+          {
+            "id": "C",
+            "text": "Defisiensi kalsium tulang"
+          },
+          {
+            "id": "D",
+            "text": "Infeksi usus buntu"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Adanya proteinuria bersamaan dengan tekanan darah >= 140/90 mmHg merupakan tanda penegak diagnosis preeklampsia."
+      },
+      {
+        "id": 15,
+        "category": "Persiapan Persalinan",
+        "question": "Fasilitas pelayanan kesehatan yang TIDAK dianjurkan sebagai tempat persalinan mandiri tanpa tenaga kompeten adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Puskesmas PONED"
+          },
+          {
+            "id": "B",
+            "text": "Klinik Pratama Rawat Inap Bidan"
+          },
+          {
+            "id": "C",
+            "text": "Rumah sendiri dengan bantuan dukun beranak tradisional"
+          },
+          {
+            "id": "D",
+            "text": "Rumah Sakit Rujukan PONEK"
+          }
+        ],
+        "correctAnswer": "C",
+        "explanation": "Seluruh persalinan harus ditolong oleh tenaga kesehatan kompeten (dokter/bidan) di fasilitas pelayanan kesehatan terstandar."
+      },
+      {
+        "id": 16,
+        "category": "Persiapan Persalinan",
+        "question": "Keluarnya lendir bercampur sedikit darah (bloody show) pada usia kehamilan 38 minggu menandakan...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tanda bahaya perdarahan yang harus digugurkan"
+          },
+          {
+            "id": "B",
+            "text": "Sumbat lendir serviks lepas karena mulut rahim mulai melunak dan membuka (tanda persalinan mendekat)"
+          },
+          {
+            "id": "C",
+            "text": "Infeksi menular seksual akut"
+          },
+          {
+            "id": "D",
+            "text": "Robekan dinding rahim spontan"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Bloody show adalah tanda fisiologis bahwa leher rahim mulai mendatar dan membuka mempersiapkan persalinan."
+      },
+      {
+        "id": 17,
+        "category": "Nifas dan Menyusui",
+        "question": "Cairan darah nifas berwarna merah segar bercampur sisa sel desidua yang keluar pada hari ke 1–3 pasca melahirkan disebut...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Lochia Rubra"
+          },
+          {
+            "id": "B",
+            "text": "Lochia Serosa"
+          },
+          {
+            "id": "C",
+            "text": "Lochia Alba"
+          },
+          {
+            "id": "D",
+            "text": "Lochia Purulenta"
+          }
+        ],
+        "correctAnswer": "A",
+        "explanation": "Urutan lochia normal: Rubra (hari 1–3, merah), Sanguinolenta (hari 3–7, merah kecokelatan), Serosa (hari 7–14, kekuningan), Alba (>14 hari, putih jernih)."
+      },
+      {
+        "id": 18,
+        "category": "Nifas dan Menyusui",
+        "question": "Penyebab paling sering timbulnya rasa nyeri hebat dan puting lecet pada awal masa menyusui adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Produksi ASI yang terlalu banyak"
+          },
+          {
+            "id": "B",
+            "text": "Posisi pelekatan mulut bayi yang tidak tepat (hanya mengisap ujung puting saja)"
+          },
+          {
+            "id": "C",
+            "text": "Bayi terlalu sering disusui"
+          },
+          {
+            "id": "D",
+            "text": "Ibu terlalu banyak mengonsumsi sayuran hijau"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Pelekatan yang benar mencakup sebagian besar areola bawah sehingga puting berada jauh di langit-langit lunak mulut bayi tanpa tergesek gusi."
+      },
+      {
+        "id": 19,
+        "category": "Perawatan Bayi Baru Lahir",
+        "question": "Tanda bahaya tali pusat yang mengindikasikan terjadinya infeksi (omfalitis) pada bayi baru lahir adalah...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Pangkal tali pusat mengering dan berwarna kehitaman tanpa bau"
+          },
+          {
+            "id": "B",
+            "text": "Kulit sekitar tali pusat merah, bengkak, mengeluarkan nanah, dan berbau busuk"
+          },
+          {
+            "id": "C",
+            "text": "Tali pusat puput dengan sendirinya pada hari ke-7"
+          },
+          {
+            "id": "D",
+            "text": "Bayi tetap menyusu kuat dan tidak demam"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Omfalitis adalah infeksi bakteri pada tali pusat yang dapat menyebar cepat menjadi sepsis neonatorum jika tidak diobati antibiotik."
+      },
+      {
+        "id": 20,
+        "category": "Perawatan Bayi Baru Lahir",
+        "question": "Munculnya warna kuning (ikterus) pada kulit bayi baru lahir yang dinyatakan BERBAHAYA (patologis) ditandai oleh...",
+        "options": [
+          {
+            "id": "A",
+            "text": "Kuning baru muncul pada hari ke-3 dan bayi aktif menyusu"
+          },
+          {
+            "id": "B",
+            "text": "Kuning muncul dalam 24 jam pertama kehidupan, menjalar hingga telapak tangan/kaki, dan bayi lemas"
+          },
+          {
+            "id": "C",
+            "text": "Kuning perlahan menghilang setelah usia 7 hari"
+          },
+          {
+            "id": "D",
+            "text": "Warna tinja bayi berwarna kuning kecokelatan normal"
+          }
+        ],
+        "correctAnswer": "B",
+        "explanation": "Kuning yang muncul dalam <24 jam pertama atau kadar bilirubin sangat tinggi berisiko memicu kerusakan otak (kernikterus)."
+      }
+    ]
+  }
+}
