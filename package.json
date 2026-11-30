@@ -16,7 +16,7 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/adapter-vercel": "^7.0.5",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tailwindcss/vite": "^4.3.5",
@@ -28,6 +28,9 @@
 		"vite": "^8.3.8"
 	},
 	"packageManager": "pnpm@11.21.0+sha512.521705bce689924eac72f5a3587122f362689ef6571e55ba80076fd637c11132ecffada26fad4ea79c485bfddbfd3d5a2a5b05805a77e893de71ec8a6cca3bb1",
+	"engines": {
+		"node": ">=22"
+	},
 	"dependencies": {
 		"@lucide/svelte": "1.84.0",
 		"canvas-confetti": "1.9.4",
