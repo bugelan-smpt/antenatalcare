@@ -17,9 +17,11 @@
 	// Routes that display the sidebar on desktop (lg:)
 	const sidebarRoutes = ['/dashboard', '/modul', '/quiz', '/post-test'];
 
+	const isDetailPage = $derived(page.url.pathname.includes('/detail'));
+
 	const hasSidebar = $derived(
 		sidebarRoutes.some((route) => page.url.pathname.startsWith(route)) &&
-		!page.url.pathname.includes('/detail')
+		!isDetailPage
 	);
 </script>
 
@@ -30,7 +32,12 @@
 </svelte:head>
 
 <div class="min-h-screen bg-[#F8F9FB] text-[#2D264B] flex flex-col">
-	{#if hasSidebar}
+	{#if isDetailPage}
+		<!-- Pure focused reader: No website header, no sidebar, no bottom nav, no footer -->
+		<main class="flex-1 min-h-screen">
+			{@render children()}
+		</main>
+	{:else if hasSidebar}
 		<!-- Desktop (lg:) Fixed Sidebar: Never scrolls with content -->
 		<Sidebar />
 
